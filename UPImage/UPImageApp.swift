@@ -11,7 +11,7 @@ import SwiftUI
 struct UPImageApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            UploadScreen()
         }
     }
 }
